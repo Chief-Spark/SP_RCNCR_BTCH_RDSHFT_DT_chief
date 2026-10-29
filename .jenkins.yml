@@ -1,7 +1,5 @@
-version: 1.0.0
-global:
-  application: null
-  type: null
-  tech: database
-  language: redshift
-  jdk: 8
+tech: database
+language: redshift
+application: dba_rncr_batch
+type: data
+order: 3
