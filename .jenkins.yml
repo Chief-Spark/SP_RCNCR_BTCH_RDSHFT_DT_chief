@@ -1,5 +1,9 @@
-tech: database
-language: redshift
-application: dba_rncr_batch
-type: data
-order: 3
+# DATABASE-REDSHIFT - Unificacion+Ordenamiento STRCT (tablas / catalogo / vistas)
+version: 1.0.0
+global:
+  application: dba_batch
+  type: data
+  tech: database
+  language: redshift
+  jdk: 8
+  order: 3
