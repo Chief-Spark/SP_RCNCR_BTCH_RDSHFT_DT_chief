@@ -1,0 +1,1 @@
+TRUNCATE TABLE bdm_tempo.tbl_validacion_sin_datos;
