@@ -1,1 +1,0 @@
-TRUNCATE TABLE bdm_tempo.tbl_conocimiento_cliente_sin_datos;

@@ -1,1 +1,0 @@
-TRUNCATE TABLE bdm_tempo.tbl_esencial_con_datos;
